@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>PhishSim Dashboard</title></head>
+<body style="font-family: Arial; padding: 20px;">
+    <h1>Campaign Dashboard</h1>
+    <table border="1" cellpadding="10">
+        <tr><th>Emails Sent</th><td>{{ stats.sent }}</td></tr>
+        <tr><th>Opens</th><td>{{ stats.opens }}</td></tr>
+        <tr><th>Clicks</th><td>{{ stats.clicks }}</td></tr>
+        <tr><th>Credentials Entered</th><td>{{ stats.credentials }}</td></tr>
+    </table>
+    <p><a href="/report">JSON Report</a></p>
+</body>
+</html>

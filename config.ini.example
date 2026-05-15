@@ -1,0 +1,35 @@
+[smtp]
+host = smtp.gmail.com
+port = 587
+username = your_email@gmail.com
+password = YOUR_APP_PASSWORD (see README)
+use_ssl = false
+starttls = true
+
+[email]
+header_from_name = Corporate Security Team
+header_from_addr = security@company.gov.xx
+envelope_from = your_email@gmail.com
+reply_to = your_email@gmail.com
+phish_url = http://localhost:5000/login
+tracking_base_url = http://localhost:5000
+template_file =
+subjects = Urgent: Password expiry in 24 hours, Security Alert: Unusual login detected, Action Required: Your account will be suspended
+body_templates = Dear {name},<br>Your password expires in <b>24 hours</b>. Please update now.|Dear {name},<br>Suspicious login detected. Verify your account.
+attachment_path =
+to = recipient@example.com
+
+[campaign]
+targets_file = targets.csv
+min_delay = 10
+max_delay = 30
+send_log = campaign.log
+event_log = events.log
+
+[webapp]
+host = 0.0.0.0
+port = 5000
+debug = false
+allowed_redirect_domains = localhost
+training_redirect = http://localhost:5000/training
+login_template =
